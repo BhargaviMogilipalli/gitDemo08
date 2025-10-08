@@ -10,5 +10,6 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	<flow name="demgitFlow" doc:id="95be6dfd-fa0e-4c67-b69d-04f4acaa84d6" >
 		<http:listener doc:name="Listener" doc:id="50ca4eee-210e-431e-a669-a00e4915bcff" config-ref="HTTP_Listener_config" path="/demo1"/>
 		<set-payload value='#["Git demo"]' doc:name="Set Payload" doc:id="a746e2e4-a0ec-4315-9d93-106f76ce815c" />
+		<logger level="INFO" doc:name="Logger" doc:id="bc160292-5338-4e89-88c1-9c78f6596776" message="#[payload]" category="Output"/>
 	</flow>
 </mule>
